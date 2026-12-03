@@ -419,8 +419,24 @@ body.e5-page .card h3{
   color: #ffffff !important;
 }
 
-body.e5-page .card{
-  margin-bottom: 40px;
+body.e5-page .e5-list{
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+body.e5-page .e5-sub{
+  color: var(--muted);
+  font-weight: 700;
+}
+body.e5-page .item .btn{
+  flex-shrink: 0;
+}
+@media (max-width: 700px){
+  body.e5-page .section-head,
+  body.e5-page .item{
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }
 /* Page E6 : espace sous le titre */
 body.e6-page .page-title{
